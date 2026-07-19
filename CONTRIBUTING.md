@@ -40,6 +40,14 @@ the MiHashport WhatsApp wallet — see [README.md](README.md) for context and
   in the codebase.
 - Run `npm run lint` and `npm run build` locally before opening a PR.
 
+## Accessibility
+
+- Treat motion as optional. New animations, transitions, and smooth scrolling
+  must respect `prefers-reduced-motion`; the global fallback in
+  `src/app/globals.css` makes non-essential motion finish immediately.
+- Keep essential feedback perceivable without motion. Pair animated loading,
+  success, and error states with persistent text, icons, or other static cues.
+
 ## CI
 
 CI must be green before a PR will be reviewed. CI runs `npm run build` on
